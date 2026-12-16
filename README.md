@@ -13,8 +13,9 @@ I added a Tint shader effect to the rails. A tint is a effect that allows you to
 <img width="1526" height="762" alt="image" src="https://github.com/user-attachments/assets/150207b7-86a3-44b2-98cb-145ed8a5df50" />
 
 Water: 
-I used a scrolling water shader effect. A scrolling shader effect allows you to offset the UV so that it looks like the textures are moving, giving you a real time animated effect. It first starts with creating 2 float's, scrollX and scrollY allows you to move the UV's on the x and y axes. I then combine both and multiply it with Time and add the UV to it. Lastly, I add a texture and hook it to a sample texture and added it to baseColor. <img width="436" height="398" alt="Screenshot 2026-12-16 141726" src="https://github.com/user-attachments/assets/815d19ed-05a9-45a2-9c85-55000098cfb6" />
+I used a scrolling water shader effect. A scrolling shader effect allows you to offset the UV so that it looks like the textures are moving, giving you a real time animated effect. It first starts with creating 2 float's, scrollX and scrollY allows you to move the UV's on the x and y axes. I then combine both and multiply it with Time and add the UV to it. Lastly, I add a texture and hook it to a sample texture and added it to baseColor. 
 <img width="1297" height="581" alt="image" src="https://github.com/user-attachments/assets/53ea9187-a7ef-4410-86c2-8a649402b2ab" />
+<img width="436" height="398" alt="Screenshot 2026-12-16 141726" src="https://github.com/user-attachments/assets/815d19ed-05a9-45a2-9c85-55000098cfb6" />
 
 
 

@@ -17,6 +17,21 @@ I used a scrolling water shader effect. A scrolling shader effect allows you to 
 <img width="1297" height="581" alt="image" src="https://github.com/user-attachments/assets/53ea9187-a7ef-4410-86c2-8a649402b2ab" />
 <img width="436" height="398" alt="Screenshot 2026-12-16 141726" src="https://github.com/user-attachments/assets/815d19ed-05a9-45a2-9c85-55000098cfb6" />
 
+Color Shader:
+
+I added my first ever shader to this project which is just a basic color shader. This color shader allows you to alter the rbg values to change the color of the object.
+
+<img width="350" height="271" alt="image" src="https://github.com/user-attachments/assets/367e0f0a-04e1-4567-b2b6-5dc094f02b8b" />
+
+<img width="482" height="452" alt="image" src="https://github.com/user-attachments/assets/90b47fa4-4cfa-4e81-b8f2-3870703aa790" />
+
+
+Post processing effects: 
+
+I added a film grain effect which allows the camera view to have a static effect on it. I thought it was a nice touch given the game is pretty old. I also added  vigenette which darkens the corners of the camera view.
+
+
+
 
 
 
